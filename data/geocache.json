@@ -110,5 +110,9 @@
     "lat": 39.7933597,
     "lng": -104.7590368
   },
-  "9200 n harlan st, westminster, co 80020, usa, westminster, co": null
+  "9200 n harlan st, westminster, co 80020, usa, westminster, co": null,
+  "380 s. cherokee st., denver, co": {
+    "lat": 39.7097139,
+    "lng": -104.992299
+  }
 }
