@@ -1267,5 +1267,14 @@
     "venue": "Interstate Draft House — Outdoor Patio",
     "address": "1235 E Palmer St, Philadelphia, PA 19125",
     "confidence": 0.95
+  },
+  "4045494710601732577": {
+    "is_event": false,
+    "title": null,
+    "date": null,
+    "time": null,
+    "venue": null,
+    "address": null,
+    "confidence": 0
   }
 }
